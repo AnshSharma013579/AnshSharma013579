@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" shape-rendering="crispEdges">
+  <!-- Deep Koi Pond Background -->
+  <rect width="800" height="200" fill="#0b192c" />
+  <rect x="8" y="8" width="784" height="184" fill="#0f243e" />
+
+  <!-- Pixel Art Double Frame -->
+  <rect x="8" y="8" width="784" height="4" fill="#38bdf8" />
+  <rect x="8" y="188" width="784" height="4" fill="#38bdf8" />
+  <rect x="8" y="8" width="4" height="184" fill="#38bdf8" />
+  <rect x="788" y="8" width="4" height="184" fill="#38bdf8" />
+
+  <!-- Corner Pixel Accents (Koi Orange) -->
+  <rect x="8" y="8" width="12" height="12" fill="#f97316" />
+  <rect x="780" y="8" width="12" height="12" fill="#f97316" />
+  <rect x="8" y="180" width="12" height="12" fill="#f97316" />
+  <rect x="780" y="180" width="12" height="12" fill="#f97316" />
+
+  <!-- Subtle Water Ripples -->
+  <rect x="40" y="40" width="48" height="4" fill="#1e3a5f" />
+  <rect x="52" y="48" width="24" height="4" fill="#1e3a5f" />
+  <rect x="640" y="144" width="64" height="4" fill="#1e3a5f" />
+  <rect x="656" y="152" width="32" height="4" fill="#1e3a5f" />
+  <rect x="280" y="160" width="80" height="4" fill="#1e3a5f" />
+
+  <!-- Pixel Lilypad (Left) -->
+  <rect x="56" y="128" width="32" height="4" fill="#16a34a" />
+  <rect x="48" y="132" width="48" height="4" fill="#22c55e" />
+  <rect x="44" y="136" width="56" height="8" fill="#22c55e" />
+  <rect x="44" y="144" width="40" height="4" fill="#16a34a" />
+  <rect x="92" y="144" width="8" height="4" fill="#16a34a" />
+  <rect x="48" y="148" width="48" height="4" fill="#15803d" />
+  <rect x="56" y="152" width="32" height="4" fill="#15803d" />
+  <!-- Lily Flower -->
+  <rect x="64" y="128" width="12" height="8" fill="#f472b6" />
+  <rect x="68" y="124" width="4" height="4" fill="#fbcfe8" />
+
+  <!-- Pixel Koi Fish Sprite (Right) -->
+  <!-- Tail -->
+  <rect x="708" y="68" width="8" height="8" fill="#f97316" />
+  <rect x="716" y="64" width="8" height="4" fill="#fb923c" />
+  <rect x="716" y="76" width="8" height="4" fill="#fb923c" />
+  <!-- Body -->
+  <rect x="676" y="64" width="32" height="16" fill="#f8fafc" />
+  <rect x="684" y="60" width="20" height="24" fill="#f8fafc" />
+  <!-- Koi Spots -->
+  <rect x="684" y="64" width="12" height="8" fill="#f97316" />
+  <rect x="696" y="72" width="8" height="8" fill="#ea580c" />
+  <rect x="676" y="68" width="4" height="4" fill="#0f172a" />
+  <!-- Fins -->
+  <rect x="688" y="56" width="8" height="4" fill="#fb923c" />
+  <rect x="688" y="84" width="8" height="4" fill="#fb923c" />
+  <!-- Bubbles -->
+  <rect x="656" y="60" width="4" height="4" fill="#7dd3fc" />
+  <rect x="648" y="52" width="4" height="4" fill="#38bdf8" />
+
+  <!-- Pixel Shield Icon (Top Left) -->
+  <rect x="56" y="44" width="20" height="4" fill="#38bdf8" />
+  <rect x="52" y="48" width="28" height="12" fill="#0284c7" />
+  <rect x="56" y="60" width="20" height="4" fill="#0284c7" />
+  <rect x="60" y="64" width="12" height="4" fill="#38bdf8" />
+  <rect x="64" y="68" width="4" height="4" fill="#38bdf8" />
+  <rect x="62" y="52" width="8" height="4" fill="#f8fafc" />
+
+  <!-- Title & Subtitle -->
+  <text x="400" y="92" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="38" font-weight="bold" letter-spacing="4" fill="#f8fafc">ANSH SHARMA</text>
+  <rect x="230" y="106" width="340" height="4" fill="#f97316" />
+  <text x="400" y="132" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="16" font-weight="bold" letter-spacing="2" fill="#7dd3fc">&gt;_ CYBERSECURITY  |  SYSTEMS  |  AI</text>
+  <text x="400" y="156" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="12" fill="#94a3b8">BUILDING SECURE TOOLS &amp; EXPLORING LOW-LEVEL TECH</text>
+</svg>
